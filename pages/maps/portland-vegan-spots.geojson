@@ -657,6 +657,33 @@
           }
         }
       }
+    },
+    {
+      "type": "Feature",
+      "id": "nudi-noodle-place",
+      "geometry": { "type": "Point", "coordinates": [-122.618079, 45.479016] },
+      "properties": {
+        "name": "Nudi Noodle Place",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["thai", "noodles"],
+        "address": "4310 SE Woodstock Blvd, Portland, OR 97206",
+        "websiteUrl": "https://nudipdx.com/index.html",
+        "notes": "The tofu and vegetable noodle soup can be made vegan.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "12:00", "closes": "15:00" }, { "opens": "16:00", "closes": "21:00" }],
+            "tue": [{ "opens": "12:00", "closes": "15:00" }, { "opens": "16:00", "closes": "21:00" }],
+            "wed": [{ "opens": "12:00", "closes": "15:00" }, { "opens": "16:00", "closes": "21:00" }],
+            "thu": [{ "opens": "12:00", "closes": "15:00" }, { "opens": "16:00", "closes": "21:00" }],
+            "fri": [{ "opens": "12:00", "closes": "15:00" }, { "opens": "16:00", "closes": "21:00" }],
+            "sat": [{ "opens": "12:00", "closes": "21:00" }],
+            "sun": [{ "opens": "12:00", "closes": "21:00" }]
+          }
+        }
+      }
     }
   ]
 }
