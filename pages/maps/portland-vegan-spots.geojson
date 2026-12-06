@@ -1,0 +1,142 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kates-ice-cream-mississippi",
+      "geometry": { "type": "Point", "coordinates": [-122.675713, 45.549781] },
+      "properties": {
+        "name": "Kate’s Ice Cream",
+        "locationName": "Mississippi",
+        "veganStatus": "vegan",
+        "venueType": "dessert-shop",
+        "foodTypes": ["ice-cream", "ice-cream-cakes"],
+        "address": "3713 N Mississippi Ave, Portland, OR 97227",
+        "websiteUrl": "https://www.katesicecream.com/",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-05",
+          "weekly": {
+            "mon": [{ "opens": "14:00", "closes": "21:00" }],
+            "tue": [{ "opens": "14:00", "closes": "21:00" }],
+            "wed": [{ "opens": "14:00", "closes": "21:00" }],
+            "thu": [{ "opens": "14:00", "closes": "21:00" }],
+            "fri": [{ "opens": "12:00", "closes": "22:00" }],
+            "sat": [{ "opens": "12:00", "closes": "22:00" }],
+            "sun": [{ "opens": "12:00", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kates-ice-cream-nw-23rd",
+      "geometry": { "type": "Point", "coordinates": [-122.698594, 45.533143] },
+      "properties": {
+        "name": "Kate’s Ice Cream",
+        "locationName": "NW 23rd",
+        "veganStatus": "vegan",
+        "venueType": "dessert-shop",
+        "foodTypes": ["ice-cream", "ice-cream-cakes"],
+        "address": "1430 NW 23rd Ave, Portland, OR 97210",
+        "websiteUrl": "https://www.katesicecream.com/",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-05",
+          "weekly": {
+            "mon": [{ "opens": "15:00", "closes": "21:00" }],
+            "tue": [{ "opens": "15:00", "closes": "21:00" }],
+            "wed": [{ "opens": "15:00", "closes": "21:00" }],
+            "thu": [{ "opens": "15:00", "closes": "21:00" }],
+            "fri": [{ "opens": "12:00", "closes": "22:00" }],
+            "sat": [{ "opens": "12:00", "closes": "22:00" }],
+            "sun": [{ "opens": "12:00", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "voodoo-doughnut-old-town",
+      "geometry": { "type": "Point", "coordinates": [-122.673133, 45.522617] },
+      "properties": {
+        "name": "Voodoo Doughnut",
+        "locationName": "Old Town",
+        "veganStatus": "vegan-friendly",
+        "venueType": "bakery",
+        "foodTypes": ["doughnuts"],
+        "address": "22 SW 3rd Ave, Portland, OR 97204",
+        "websiteUrl": "https://voodoodoughnut.com/locations/",
+        "notes": "The menu marks vegan options and lists a Vegan Dozen.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }],
+            "tue": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }],
+            "wed": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }],
+            "thu": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }],
+            "fri": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }],
+            "sat": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }],
+            "sun": [{ "opens": "06:00", "closes": "03:00", "closesNextDay": true }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "voodoo-doughnut-davis",
+      "geometry": { "type": "Point", "coordinates": [-122.650491, 45.524470] },
+      "properties": {
+        "name": "Voodoo Doughnut",
+        "locationName": "Davis",
+        "veganStatus": "vegan-friendly",
+        "venueType": "bakery",
+        "foodTypes": ["doughnuts"],
+        "address": "1501 NE Davis St, Portland, OR 97232",
+        "websiteUrl": "https://voodoodoughnut.com/locations/",
+        "notes": "The menu marks vegan options and lists a Vegan Dozen.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "06:00", "closes": "23:00" }],
+            "tue": [{ "opens": "06:00", "closes": "23:00" }],
+            "wed": [{ "opens": "06:00", "closes": "23:00" }],
+            "thu": [{ "opens": "06:00", "closes": "23:00" }],
+            "fri": [{ "opens": "06:00", "closes": "00:00", "closesNextDay": true }],
+            "sat": [{ "opens": "06:00", "closes": "00:00", "closesNextDay": true }],
+            "sun": [{ "opens": "06:00", "closes": "00:00", "closesNextDay": true }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jade-rabbit",
+      "geometry": { "type": "Point", "coordinates": [-122.626170, 45.511926] },
+      "properties": {
+        "name": "Jade Rabbit",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["dim-sum", "pan-asian"],
+        "address": "3632 SE Hawthorne Blvd, Portland, OR 97214",
+        "websiteUrl": "https://www.jaderabbitpdx.com/",
+        "notes": "Reservations are encouraged. Last seating is at 8:15 PM, and the kitchen takes its last orders at 8:30 PM.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "12:00", "closes": "21:00" }],
+            "tue": [{ "opens": "12:00", "closes": "21:00" }],
+            "wed": [{ "opens": "12:00", "closes": "21:00" }],
+            "thu": [{ "opens": "12:00", "closes": "21:00" }],
+            "fri": [{ "opens": "12:00", "closes": "21:00" }],
+            "sat": [{ "opens": "11:00", "closes": "21:00" }],
+            "sun": [{ "opens": "11:00", "closes": "21:00" }]
+          }
+        }
+      }
+    }
+  ]
+}

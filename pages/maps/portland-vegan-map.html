@@ -29,11 +29,67 @@
             position: relative;
             flex: 1;
             isolation: isolate;
+            --pin-vegan: #72c86a;
+            --pin-vegan-friendly: #f5c451;
         }
 
         #portland-map {
             position: absolute;
             inset: 0;
+        }
+
+        .spot-pin--vegan {
+            --pin-color: var(--pin-vegan);
+        }
+
+        .spot-pin--vegan-friendly {
+            --pin-color: var(--pin-vegan-friendly);
+        }
+
+        .spot-pin::before {
+            content: "";
+            display: block;
+            width: 24px;
+            height: 24px;
+            border: 2px solid #28332b;
+            border-radius: 50% 50% 50% 0;
+            background: var(--pin-color);
+            transform: rotate(-45deg);
+        }
+
+        #spot-legend {
+            position: absolute;
+            z-index: 1000;
+            bottom: 25px;
+            left: 10px;
+            padding: 6px 10px;
+            border-radius: 4px;
+            background: var(--cream);
+            color: var(--ink);
+            font-size: 12px;
+            pointer-events: none;
+        }
+
+        .spot-legend-swatch {
+            display: inline-block;
+            width: 11px;
+            height: 11px;
+            margin-right: 4px;
+            border: 1px solid #28332b;
+            border-radius: 50%;
+            background: var(--pin-color);
+        }
+
+        .spot-popup {
+            padding: 4px 0;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .spot-popup-category {
+            margin-top: 4px;
+            font-size: 13px;
+            font-weight: 400;
         }
 
         #map-loading,
@@ -60,6 +116,10 @@
     <main>
         <h1 class="sr-only">Portland Vegan Map</h1>
         <div id="portland-map" role="region" aria-label="Interactive map of Portland, Oregon"></div>
+        <aside id="spot-legend" aria-label="Map legend" hidden>
+            <div><span class="spot-legend-swatch spot-pin--vegan" aria-hidden="true"></span> Vegan</div>
+            <div><span class="spot-legend-swatch spot-pin--vegan-friendly" aria-hidden="true"></span> Vegan Friendly</div>
+        </aside>
         <div id="map-loading" role="status" hidden>
             <img src="./map-loader.gif" width="32" height="32" alt="Loading Portland map">
         </div>
@@ -108,13 +168,7 @@
                 loadingIndicator.hidden = true;
             }).addTo(map);
 
-            fetch('./portland-city-limits.geojson')
-                .then((response) => {
-                    if (!response.ok) {
-                        throw new Error(`City limits request failed with status ${response.status}`);
-                    }
-                    return response.json();
-                })
+            loadGeoJSON('./portland-city-limits.geojson')
                 .then((boundary) => {
                     L.geoJSON(boundary, {
                         interactive: false,
@@ -123,6 +177,63 @@
                     }).addTo(map);
                 })
                 .catch((error) => console.warn('Could not load Portland city limits.', error));
+
+            loadGeoJSON('./portland-vegan-spots.geojson')
+                .then((spots) => {
+                    L.geoJSON(spots, {
+                        filter: ({ geometry }) => geometry?.type === 'Point',
+                        pointToLayer: ({ properties }, latlng) => {
+                            const name = properties.locationName
+                                ? `${properties.name} · ${properties.locationName}`
+                                : properties.name;
+                            const icon = L.divIcon({
+                                className: `spot-pin spot-pin--${properties.veganStatus}`,
+                                iconSize: [24, 30],
+                                iconAnchor: [12, 29],
+                                popupAnchor: [0, -29]
+                            });
+                            return L.marker(latlng, { icon, title: name, alt: name })
+                                .bindPopup(createSpotPopup(name, properties), { minWidth: 170 });
+                        }
+                    }).addTo(map);
+                    document.getElementById('spot-legend').hidden = false;
+                })
+                .catch((error) => console.warn('Could not load Portland vegan spots.', error));
+        }
+
+        async function loadGeoJSON(url) {
+            const response = await fetch(url);
+            if (!response.ok) {
+                throw new Error(`${url} returned HTTP ${response.status}`);
+            }
+            return response.json();
+        }
+
+        function createSpotPopup(name, { websiteUrl, veganStatus, venueType }) {
+            const popup = document.createElement('div');
+            popup.className = 'spot-popup';
+
+            if (/^https?:\/\//i.test(websiteUrl)) {
+                const website = document.createElement('a');
+                website.href = websiteUrl;
+                website.target = '_blank';
+                website.rel = 'noopener noreferrer';
+                website.textContent = name;
+                popup.append(website);
+            } else {
+                popup.textContent = name;
+            }
+
+            const category = document.createElement('div');
+            category.className = 'spot-popup-category';
+            const status = veganStatus === 'vegan' ? 'Vegan' : 'Vegan Friendly';
+            const venueLabel = venueType.split('-')
+                .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+                .join(' ');
+            category.textContent = `${status} · ${venueLabel}`;
+            popup.append(category);
+
+            return popup;
         }
     </script>
 </body>
