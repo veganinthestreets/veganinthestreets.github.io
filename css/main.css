@@ -54,6 +54,15 @@ body {
 	color: var(--sun);
 }
 
+.home-navigation > a.navbar-brand {
+	-webkit-tap-highlight-color: transparent;
+}
+
+.home-navigation > a.navbar-brand:focus:not(:focus-visible),
+.home-navigation > a.navbar-brand:active:not(:focus-visible) {
+	outline: none;
+}
+
 .home-navigation {
 	display: flex;
 	align-items: center;
