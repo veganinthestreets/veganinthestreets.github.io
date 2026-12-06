@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "example-scoop-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.676, 45.536]
+      },
+      "properties": {
+        "name": "Example Scoop Shop",
+        "veganStatus": "vegan",
+        "venueType": "dessert-shop",
+        "foodTypes": ["ice-cream", "ice-cream-cakes"],
+        "address": "456 Sample Avenue, Portland, OR",
+        "websiteUrl": "https://example.com/scoop-shop",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-05",
+          "weekly": {
+            "mon": [],
+            "tue": [{ "opens": "14:00", "closes": "21:00" }],
+            "wed": [{ "opens": "14:00", "closes": "21:00" }],
+            "thu": [{ "opens": "14:00", "closes": "21:00" }],
+            "fri": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "sat": [{ "opens": "12:00", "closes": "22:00" }],
+            "sun": [{ "opens": "12:00", "closes": "21:00" }]
+          },
+          "exceptions": {
+            "2026-12-25": []
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "example-noodle-cart",
+      "geometry": null,
+      "properties": {
+        "name": "Example Noodle Cart",
+        "veganStatus": "vegan-friendly",
+        "venueType": "food-cart",
+        "foodTypes": ["thai", "noodles"],
+        "address": "123 Example Street, Portland, OR",
+        "websiteUrl": "https://example.com/noodle-cart",
+        "notes": "The menu marks vegan noodle dishes."
+      }
+    }
+  ]
+}
