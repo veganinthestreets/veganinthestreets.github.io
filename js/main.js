@@ -1,10 +1,3 @@
-const goToHome = () => {
-    let path = window.location.href.split('/');
-    if (path[path.length - 1] !== 'index.html') {
-        window.location.href = "../../index.html";
-    }
-};
-
 // Ingredients table check boxes
 const toggleIngredientRowComplete = (element, tableName='ingredients-table') => {
     const rowIndex = element.parentNode.parentNode.rowIndex;

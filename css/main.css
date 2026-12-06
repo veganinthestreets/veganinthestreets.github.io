@@ -50,13 +50,19 @@ body {
 	letter-spacing: 0.2px;
 }
 
-.navbar-inverse .navbar-brand:hover {
+.navbar-inverse a.navbar-brand:hover {
 	color: var(--sun);
 }
 
-/* Button divs */
-.button-div {
-	cursor: pointer;
+.home-navigation {
+	display: flex;
+	align-items: center;
+}
+
+.navbar-inverse .home-navigation > .navbar-brand {
+	float: none;
+	height: auto;
+	padding: 15px;
 }
 
 .header-padding {
@@ -64,6 +70,14 @@ body {
 }
 
 /* Recipe card */
+.recipe-grid > a {
+	-webkit-tap-highlight-color: transparent;
+}
+
+.recipe-grid > a:focus:not(:focus-visible) {
+	outline: none;
+}
+
 .clearfix:after {
     content: ".";
     display: block;
@@ -396,81 +410,4 @@ a:hover {
 
 .instructions-table tr + tr {
 	border-top: 1px solid rgba(27, 27, 27, 0.08);
-}
-
-/* Die Up Powerups */
-.die-powerup-gen-button {
-	background-color: grey;
-	border: none;
-	color: white;
-	padding: 15px 24px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	margin: auto;
-	cursor: pointer;
-	font-size: 24px;
-	border-radius: 4px;
-}
-
-.die-powerup-gen-button:hover {
-	background-color: darkgray;
-}
-
-.die-powerup-gen-button:active {
-	background-color: darkgray;
-	transform: translateY(4px);
-}
-
-.die-powerup-gen-button:focus {
-	outline:0;
-}
-
-.die-powerup-table {
-	margin: auto;
-	background: white;
-}
-
-.die-powerup-thead-tr {
-	background: grey;
-	color: white;
-}
-
-.die-powerup-tr {
-	border: 1px solid;
-	border-collapse: true;
-}
-
-.die-powerup-tr:hover {
-	background: lightgrey;
-}
-
-.die-powerup-td {
-	padding: 6px;
-	text-align: left;
-	font-size: 20px;
-	border: 1px solid lightgray;
-	border-collapse: true;
-}
-
-.die-powerup-positive {
-	background: green;
-	color: white;
-}
-
-.die-powerup-negative {
-	background: red;
-	color: white;
-}
-
-.die-powerup-section {
-	background-color: white;
-	border: 2px solid #F5F5F5;
-	border-radius: 3px;
-	margin-top: 15px;
-	margin-bottom: 5px;
-	padding: 5px;
-	box-shadow: 2px 2px 2px black;
-	margin: auto;
-	max-width: 100%;
 }
