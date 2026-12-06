@@ -137,6 +137,499 @@
           }
         }
       }
+    },
+    {
+      "type": "Feature",
+      "id": "mekha-noodle-sandy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.592422, 45.546828]
+      },
+      "properties": {
+        "name": "Mekha Noodle",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["vietnamese", "pho"],
+        "address": "6846 NE Sandy Blvd, Portland, OR 97213",
+        "websiteUrl": "https://www.mekharestaurants.com/menu-2",
+        "notes": "The menu lists vegetarian pho. Ask staff to confirm the broth and toppings are vegan when ordering.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "20:30" }],
+            "tue": [{ "opens": "11:00", "closes": "20:30" }],
+            "wed": [{ "opens": "11:00", "closes": "20:30" }],
+            "thu": [{ "opens": "11:00", "closes": "20:30" }],
+            "fri": [{ "opens": "11:00", "closes": "20:30" }],
+            "sat": [{ "opens": "11:00", "closes": "20:30" }],
+            "sun": [{ "opens": "11:00", "closes": "20:30" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shandong-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.624311, 45.534986]
+      },
+      "properties": {
+        "name": "Shandong",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["chinese", "dumplings", "noodles"],
+        "address": "3724 NE Broadway, Portland, OR 97232",
+        "websiteUrl": "https://www.shandongtogo.com/",
+        "notes": "Vegan options include spinach pot stickers and tofu or soy curl lunch entrées.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "21:00" }],
+            "tue": [{ "opens": "11:00", "closes": "21:00" }],
+            "wed": [{ "opens": "11:00", "closes": "21:00" }],
+            "thu": [{ "opens": "11:00", "closes": "21:00" }],
+            "fri": [{ "opens": "11:00", "closes": "21:00" }],
+            "sat": [{ "opens": "11:00", "closes": "21:00" }],
+            "sun": [{ "opens": "11:00", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rudys-pizza-pdx",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.640848, 45.498396]
+      },
+      "properties": {
+        "name": "Rudy’s Pizza PDX",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["pizza"],
+        "address": "2443 SE Powell Blvd, Portland, OR 97202",
+        "websiteUrl": "https://rudyspizzapdx.com/",
+        "notes": "A dedicated vegan menu includes specialty pizzas, garlic knots, and plant-based wings.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "tue": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "wed": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "thu": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "fri": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "sat": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }],
+            "sun": [{ "opens": "12:00", "closes": "00:00", "closesNextDay": true }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mirisata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.641022, 45.516233]
+      },
+      "properties": {
+        "name": "Mirisata",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["sri-lankan", "rice-and-curry"],
+        "address": "2420 SE Belmont St, Portland, OR 97214",
+        "websiteUrl": "https://mirisata.com/",
+        "notes": "Worker-owned restaurant serving rice and curry with rotating daily specials.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "22:00" }],
+            "tue": [{ "opens": "11:00", "closes": "22:00" }],
+            "wed": [{ "opens": "11:00", "closes": "22:00" }],
+            "thu": [{ "opens": "11:00", "closes": "22:00" }],
+            "fri": [{ "opens": "11:00", "closes": "23:00" }],
+            "sat": [{ "opens": "10:00", "closes": "23:00" }],
+            "sun": [{ "opens": "10:00", "closes": "22:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "obon-shokudo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.660425, 45.517468]
+      },
+      "properties": {
+        "name": "Obon Shokudo",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["japanese", "udon", "onigiri", "curry"],
+        "address": "720 SE Grand Ave, Portland, OR 97214",
+        "websiteUrl": "https://www.obonpdx.com/",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-11-03",
+          "weekly": {
+            "mon": [{ "opens": "11:30", "closes": "21:00" }],
+            "tue": [],
+            "wed": [{ "opens": "11:30", "closes": "21:00" }],
+            "thu": [{ "opens": "11:30", "closes": "21:00" }],
+            "fri": [{ "opens": "11:30", "closes": "21:00" }],
+            "sat": [{ "opens": "11:30", "closes": "21:00" }],
+            "sun": [{ "opens": "11:30", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trela-greek-kitchen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.602138, 45.52636]
+      },
+      "properties": {
+        "name": "Tréla",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["greek", "mediterranean"],
+        "address": "6000 NE Glisan St, Portland, OR 97213",
+        "websiteUrl": "https://www.trelagreekkitchen.com/comingsoon",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "17:00", "closes": "22:00" }],
+            "tue": [],
+            "wed": [{ "opens": "17:00", "closes": "22:00" }],
+            "thu": [{ "opens": "17:00", "closes": "22:00" }],
+            "fri": [{ "opens": "17:00", "closes": "22:00" }],
+            "sat": [{ "opens": "16:00", "closes": "22:00" }],
+            "sun": [{ "opens": "16:00", "closes": "22:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boxcar-pizza",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.63823, 45.52891]
+      },
+      "properties": {
+        "name": "Boxcar Pizza",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["pizza", "detroit-style-pizza"],
+        "address": "2701 NE Sandy Blvd, Portland, OR 97232",
+        "websiteUrl": "https://toast.app/r/boxcar-pizza/order",
+        "notes": "Detroit-style pizza, vegan wings, and salads inside The Zipper food hall.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "11:30", "closes": "22:00" }],
+            "tue": [{ "opens": "11:30", "closes": "22:00" }],
+            "wed": [{ "opens": "11:30", "closes": "22:00" }],
+            "thu": [{ "opens": "11:30", "closes": "22:00" }],
+            "fri": [{ "opens": "11:30", "closes": "22:00" }],
+            "sat": [{ "opens": "11:30", "closes": "22:00" }],
+            "sun": [{ "opens": "11:30", "closes": "22:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adelleda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.660918, 45.523782]
+      },
+      "properties": {
+        "name": "Adelleda",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["pasta", "small-plates", "brunch"],
+        "address": "103 NE Grand Ave, Portland, OR 97232",
+        "websiteUrl": "https://www.adelledapdx.com/",
+        "notes": "Handmade pasta and seasonal small plates inside Vtopian Artisan Cheese Shop.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "17:00", "closes": "21:00" }],
+            "tue": [{ "opens": "17:00", "closes": "21:00" }],
+            "wed": [{ "opens": "17:00", "closes": "21:00" }],
+            "thu": [{ "opens": "17:00", "closes": "21:00" }],
+            "fri": [{ "opens": "17:00", "closes": "21:00" }],
+            "sat": [
+              { "opens": "10:00", "closes": "14:00" },
+              { "opens": "17:00", "closes": "21:00" }
+            ],
+            "sun": [
+              { "opens": "10:00", "closes": "14:00" },
+              { "opens": "17:00", "closes": "21:00" }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dingers-deli",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.663425, 45.520546]
+      },
+      "properties": {
+        "name": "Dinger’s Deli",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["sandwiches"],
+        "address": "304 SE 2nd Ave, Portland, OR 97214",
+        "websiteUrl": "https://dingersdeli.com/",
+        "notes": "New York-style vegan sandwiches, including Italian hoagies and chick’n Parm, served inside Wayfinder Beer.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "12:00", "closes": "21:00" }],
+            "tue": [{ "opens": "12:00", "closes": "21:00" }],
+            "wed": [{ "opens": "12:00", "closes": "21:00" }],
+            "thu": [{ "opens": "12:00", "closes": "21:00" }],
+            "fri": [{ "opens": "12:00", "closes": "22:00" }],
+            "sat": [{ "opens": "12:00", "closes": "22:00" }],
+            "sun": [{ "opens": "12:00", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "doe-donuts",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.621145, 45.535247]
+      },
+      "properties": {
+        "name": "Doe Donuts + Ice Cream",
+        "veganStatus": "vegan",
+        "venueType": "bakery",
+        "foodTypes": ["doughnuts", "ice-cream"],
+        "address": "4110 NE Sandy Blvd, Portland, OR 97212",
+        "websiteUrl": "https://www.doedonuts.com/",
+        "notes": "Scratch-made doughnuts and ice cream with rotating seasonal flavors.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "08:00", "closes": "16:00" }],
+            "tue": [{ "opens": "08:00", "closes": "16:00" }],
+            "wed": [{ "opens": "08:00", "closes": "16:00" }],
+            "thu": [{ "opens": "08:00", "closes": "16:00" }],
+            "fri": [{ "opens": "07:00", "closes": "18:00" }],
+            "sat": [{ "opens": "07:00", "closes": "18:00" }],
+            "sun": [{ "opens": "07:00", "closes": "18:00" }]
+          },
+          "exceptions": {
+            "2026-12-25": []
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "epif",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.637161, 45.525817]
+      },
+      "properties": {
+        "name": "Epif",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["brunch"],
+        "address": "404 NE 28th Ave, Portland, OR 97232",
+        "websiteUrl": "https://epifpdx.com/",
+        "notes": "Vegan brunch with Benedicts, scrambles, and pancakes.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "09:00", "closes": "14:00" }],
+            "tue": [],
+            "wed": [],
+            "thu": [],
+            "fri": [{ "opens": "09:00", "closes": "14:00" }],
+            "sat": [{ "opens": "09:00", "closes": "14:00" }],
+            "sun": [{ "opens": "09:00", "closes": "14:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mis-tacones",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.648003, 45.562606]
+      },
+      "properties": {
+        "name": "Mis Tacones",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["mexican", "tacos", "burritos"],
+        "address": "1670 NE Killingsworth St, Portland, OR 97211",
+        "websiteUrl": "https://mistaconespdx.com/",
+        "notes": "Vegan Mexican street food with hand-pressed tortillas.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "15:00", "closes": "20:30" }],
+            "tue": [{ "opens": "15:00", "closes": "20:30" }],
+            "wed": [{ "opens": "15:00", "closes": "20:30" }],
+            "thu": [{ "opens": "12:00", "closes": "20:30" }],
+            "fri": [{ "opens": "12:00", "closes": "21:30" }],
+            "sat": [{ "opens": "10:00", "closes": "21:30" }],
+            "sun": [{ "opens": "10:00", "closes": "19:30" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ice-queen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.654664, 45.508531]
+      },
+      "properties": {
+        "name": "Ice Queen",
+        "veganStatus": "vegan",
+        "venueType": "dessert-shop",
+        "foodTypes": ["paletas", "ice-cream", "soft-serve"],
+        "address": "2012 SE 11th Ave, Portland, OR 97214",
+        "websiteUrl": "https://icequeenyouscream.com/paletaria",
+        "notes": "Handcrafted vegan paletas, soft serve, and Thiccflurries.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "15:00", "closes": "21:00" }],
+            "tue": [],
+            "wed": [{ "opens": "15:00", "closes": "21:00" }],
+            "thu": [{ "opens": "15:00", "closes": "21:00" }],
+            "fri": [{ "opens": "15:00", "closes": "22:00" }],
+            "sat": [{ "opens": "15:00", "closes": "22:00" }],
+            "sun": [{ "opens": "15:00", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "norah-belmont",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.62404, 45.516665]
+      },
+      "properties": {
+        "name": "Norah",
+        "locationName": "Belmont",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["pan-asian"],
+        "address": "3801 SE Belmont St, Portland, OR 97214",
+        "websiteUrl": "https://norahpdx.com/belmont-menu",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [],
+            "tue": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "wed": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "thu": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "fri": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "sat": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "sun": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "norah-alberta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.650256, 45.559203]
+      },
+      "properties": {
+        "name": "Norah",
+        "locationName": "Alberta",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["pan-asian"],
+        "address": "1451 NE Alberta St, Portland, OR 97211",
+        "websiteUrl": "https://norahpdx.com/alberta-menu",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [],
+            "tue": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "wed": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "thu": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "fri": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "sat": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ],
+            "sun": [
+              { "opens": "12:00", "closes": "15:00" },
+              { "opens": "16:00", "closes": "21:00" }
+            ]
+          }
+        }
+      }
     }
   ]
 }

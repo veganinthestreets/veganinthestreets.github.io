@@ -4,7 +4,7 @@ This is a static GitHub Pages site with plain HTML, CSS, and JavaScript. Use dir
 
 ## Portland Vegan Map
 
-- The map is `pages/maps/portland-vegan-map.html`. It uses Leaflet with OpenStreetMap Standard tiles, visible attribution, and a full-page layout below the Recipes and Portland Map toolbar. It starts at zoom 12 and stops zooming out at zoom 10. The loader is `pages/maps/map-loader.gif`. Positron is documented in the page as an optional basemap.
+- The map is `pages/maps/portland-vegan-map.html`. It uses Leaflet with OpenStreetMap Standard tiles, visible attribution, and a full-page layout below the Recipes and Portland Map toolbar. The opening view fits the venue pins when available and stops zooming out at zoom 10. The loader is `pages/maps/map-loader.gif`. Positron is documented in the page as an optional basemap.
 - The official city-limits outline is `pages/maps/portland-city-limits.geojson`. Venue records live in the separate `pages/maps/portland-vegan-spots.geojson` collection. Use the `geojson-spot-creator` skill for venue entries.
 - The map loads the city boundary and plots venue Point features from the collection. Each pin opens a popup with venue details. Entries with pending geometry stay in the collection until their coordinates are verified.
 
