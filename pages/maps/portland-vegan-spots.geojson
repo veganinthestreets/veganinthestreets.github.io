@@ -630,6 +630,33 @@
           }
         }
       }
+    },
+    {
+      "type": "Feature",
+      "id": "maruti-indian",
+      "geometry": { "type": "Point", "coordinates": [-122.645952, 45.512316] },
+      "properties": {
+        "name": "Maruti",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["indian", "curry"],
+        "address": "1925 SE Hawthorne Blvd, Portland, OR 97214",
+        "websiteUrl": "https://maruti-restaurant.com/",
+        "notes": "Vegan options include tikka masala, baingan bharta, and garlic naan.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-06",
+          "weekly": {
+            "mon": [{ "opens": "16:30", "closes": "20:30" }],
+            "tue": [],
+            "wed": [{ "opens": "16:30", "closes": "20:30" }],
+            "thu": [{ "opens": "16:30", "closes": "20:30" }],
+            "fri": [{ "opens": "16:30", "closes": "20:45" }],
+            "sat": [{ "opens": "16:30", "closes": "20:45" }],
+            "sun": [{ "opens": "16:30", "closes": "20:30" }]
+          }
+        }
+      }
     }
   ]
 }

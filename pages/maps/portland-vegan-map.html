@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <title>Portland Vegan Map | Vegan In The Streets</title>
+    <title>Portland Vegan Map</title>
     <link rel="icon" href="../../images/plant-thumb.png">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -81,7 +81,41 @@
             left: 7px;
         }
 
+        .spot-closed-clock {
+            display: inline-block;
+            position: relative;
+            width: 14px;
+            height: 14px;
+            border: 1px solid white;
+            border-radius: 50%;
+            background: #28332b;
+            flex: none;
+        }
+
+        .spot-closed-clock::before {
+            content: "";
+            position: absolute;
+            top: 2px;
+            left: 5px;
+            width: 4px;
+            height: 5px;
+            border: solid white;
+            border-width: 0 0 1px 1px;
+        }
+
+        .spot-pin > .spot-closed-clock {
+            display: none;
+            position: absolute;
+            top: -3px;
+            right: -4px;
+        }
+
+        .spot-pin.is-closed > .spot-closed-clock {
+            display: block;
+        }
+
         #spot-legend-types,
+        .spot-legend-hours,
         .spot-legend-actions {
             margin-top: 5px;
             padding-top: 5px;
@@ -114,6 +148,9 @@
             margin: 0;
             padding: 2px 0;
             font-weight: 400;
+        }
+
+        label.spot-filter {
             cursor: pointer;
             pointer-events: auto;
         }
@@ -139,7 +176,17 @@
             font-weight: 700;
         }
 
-        .spot-popup-category {
+        .spot-popup a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .spot-popup a:focus:not(:focus-visible),
+        .spot-popup a:active:not(:focus-visible) {
+            outline: none;
+        }
+
+        .spot-popup-category,
+        .spot-popup-hours {
             margin-top: 4px;
             font-size: 13px;
             font-weight: 400;
@@ -176,6 +223,12 @@
                 <label class="spot-filter"><input type="checkbox" name="vegan-status" value="vegan-friendly" checked> <span class="spot-legend-swatch spot-pin--vegan-friendly" aria-hidden="true"></span> Vegan Friendly</label>
             </div>
             <div id="spot-legend-types" role="group" aria-label="Venue type"></div>
+            <div class="spot-legend-hours">
+                <label class="spot-filter">
+                    <input id="spot-show-closed" type="checkbox" checked>
+                    <span class="spot-closed-clock" aria-hidden="true"></span> Closed now
+                </label>
+            </div>
             <div class="spot-legend-actions">
                 <button id="surprise-spot" class="btn btn-warning btn-sm" type="button" disabled>Surprise me</button>
             </div>
@@ -256,13 +309,13 @@
                             const { name } = properties;
                             const icon = L.divIcon({
                                 className: `spot-pin spot-pin--${properties.veganStatus}`,
-                                html: venueIcon(properties.venueType),
+                                html: venueIcon(properties.venueType) + '<span class="spot-closed-clock" aria-hidden="true"></span>',
                                 iconSize: [30, 37],
                                 iconAnchor: [15, 36],
                                 popupAnchor: [0, -36]
                             });
                             return L.marker(latlng, { icon, title: name, alt: name })
-                                .bindPopup(createSpotPopup(name, properties), { minWidth: 170 });
+                                .bindPopup(() => createSpotPopup(name, properties), { minWidth: 170 });
                         }
                     }).addTo(map);
                     const bounds = spotLayer.getBounds();
@@ -300,31 +353,44 @@
         function enableLegendControls(map, spotLayer) {
             const markers = spotLayer.getLayers();
             const legend = document.getElementById('spot-legend');
+            const showClosed = document.getElementById('spot-show-closed');
             const button = document.getElementById('surprise-spot');
             const result = document.getElementById('surprise-result');
             let lastPick;
 
             function applyFilters() {
+                const now = new Date();
                 const selectedStatuses = new Set([...legend.querySelectorAll('[name="vegan-status"]:checked')].map((input) => input.value));
                 const selectedTypes = new Set([...legend.querySelectorAll('[name="venue-type"]:checked')].map((input) => input.value));
 
                 for (const marker of markers) {
-                    const { veganStatus, venueType } = marker.feature.properties;
-                    const visible = selectedStatuses.has(veganStatus) && selectedTypes.has(venueType);
+                    const { veganStatus, venueType, hours } = marker.feature.properties;
+                    const isOpen = isSpotOpen(hours, now);
+                    const visible = selectedStatuses.has(veganStatus) && selectedTypes.has(venueType)
+                        && (showClosed.checked || isOpen !== false);
                     if (visible && !spotLayer.hasLayer(marker)) {
                         spotLayer.addLayer(marker);
                     } else if (!visible && spotLayer.hasLayer(marker)) {
                         spotLayer.removeLayer(marker);
                     }
+                    const pin = marker.getElement();
+                    if (pin) {
+                        pin.classList.toggle('is-closed', isOpen === false);
+                        pin.setAttribute('aria-label', marker.options.title + (isOpen === false ? ', closed now' : ''));
+                    }
                 }
 
                 const count = spotLayer.getLayers().length;
                 button.disabled = count === 0;
-                result.textContent = count === 0 ? 'No spots match these filters.' : `${count} spots match these filters.`;
+                return count;
             }
 
-            legend.addEventListener('change', applyFilters);
+            legend.addEventListener('change', () => {
+                const count = applyFilters();
+                result.textContent = count === 0 ? 'No spots match these filters.' : `${count} spots match these filters.`;
+            });
             button.addEventListener('click', () => {
+                applyFilters();
                 const visible = spotLayer.getLayers();
                 if (!visible.length) return;
                 const choices = visible.length > 1
@@ -337,6 +403,7 @@
                 result.textContent = `Selected ${marker.options.title}`;
             });
             applyFilters();
+            window.setInterval(applyFilters, 30000);
         }
 
         function venueIcon(type) {
@@ -350,7 +417,69 @@
                 .join(' ');
         }
 
-        function createSpotPopup(name, { websiteUrl, veganStatus, venueType }) {
+        function formatSpotTime(time) {
+            if (time === '12:00') return 'Noon';
+
+            const [hours, minutes] = time.split(':').map(Number);
+            const minuteLabel = minutes ? ':' + String(minutes).padStart(2, '0') : '';
+            return `${hours % 12 || 12}${minuteLabel} ${hours < 12 ? 'AM' : 'PM'}`;
+        }
+
+        function getScheduleDate(now, timeZone) {
+            const formatter = new Intl.DateTimeFormat('en-US', {
+                timeZone,
+                weekday: 'short',
+                year: 'numeric',
+                month: '2-digit',
+                day: '2-digit',
+                hour: '2-digit',
+                minute: '2-digit',
+                hourCycle: 'h23'
+            });
+            const { weekday, year, month, day, hour, minute } = Object.fromEntries(
+                formatter.formatToParts(now).map(({ type, value }) => [type, value])
+            );
+            return { date: `${year}-${month}-${day}`, weekday: weekday.toLowerCase(), time: `${hour}:${minute}` };
+        }
+
+        function getScheduleIntervals(hours, date, weekday) {
+            return hours.exceptions?.[date] ?? hours.weekly[weekday];
+        }
+
+        function isSpotOpen(hours, now) {
+            if (!hours) return null;
+
+            const { date, weekday, time } = getScheduleDate(now, hours.timeZone);
+            const previous = new Date(date + 'T00:00:00Z');
+            previous.setUTCDate(previous.getUTCDate() - 1);
+            const previousDate = getScheduleDate(previous, 'UTC');
+            const previousIntervals = getScheduleIntervals(hours, previousDate.date, previousDate.weekday);
+            if (previousIntervals?.some(({ closes, closesNextDay }) => closesNextDay && time < closes)) {
+                return true;
+            }
+
+            const intervals = getScheduleIntervals(hours, date, weekday);
+            return intervals?.some(({ opens, closes, closesNextDay }) =>
+                time >= opens && (closesNextDay || time < closes)
+            ) ?? null;
+        }
+
+        function getTodayHours(hours, now = new Date()) {
+            if (!hours) return 'Hours unavailable';
+
+            const { date, weekday } = getScheduleDate(now, hours.timeZone);
+            const intervals = getScheduleIntervals(hours, date, weekday);
+
+            if (!intervals) return 'Hours unavailable';
+            if (!intervals.length) return 'Closed';
+
+            return intervals.map(({ opens, closes, closesNextDay }) => {
+                const end = closesNextDay && closes === '00:00' ? 'Midnight' : formatSpotTime(closes);
+                return `${formatSpotTime(opens)}–${end}`;
+            }).join(', ');
+        }
+
+        function createSpotPopup(name, { websiteUrl, veganStatus, venueType, hours }) {
             const popup = document.createElement('div');
             popup.className = 'spot-popup';
 
@@ -369,7 +498,11 @@
             category.className = 'spot-popup-category';
             const status = veganStatus === 'vegan' ? 'Vegan' : 'Vegan Friendly';
             category.textContent = `${status} · ${formatVenueType(venueType)}`;
-            popup.append(category);
+
+            const todayHours = document.createElement('div');
+            todayHours.className = 'spot-popup-hours';
+            todayHours.textContent = `Today: ${getTodayHours(hours)}`;
+            popup.append(category, todayHours);
 
             return popup;
         }
