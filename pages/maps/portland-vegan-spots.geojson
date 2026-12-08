@@ -684,6 +684,251 @@
           }
         }
       }
+    },
+    {
+      "type": "Feature",
+      "id": "secret-pizza-society",
+      "geometry": { "type": "Point", "coordinates": [-122.588576, 45.526596] },
+      "properties": {
+        "name": "Secret Pizza Society",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["pizza", "sandwiches"],
+        "address": "7201 NE Glisan St, Portland, OR 97213",
+        "websiteUrl": "https://secretpizzasociety.com/",
+        "notes": "Gluten-free crust is available for any pizza.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "21:00" }],
+            "tue": [{ "opens": "11:00", "closes": "21:00" }],
+            "wed": [{ "opens": "11:00", "closes": "21:00" }],
+            "thu": [{ "opens": "11:00", "closes": "21:00" }],
+            "fri": [{ "opens": "11:00", "closes": "22:00" }],
+            "sat": [{ "opens": "13:00", "closes": "22:00" }],
+            "sun": [{ "opens": "13:00", "closes": "21:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harlow-se-division",
+      "geometry": {"type":"Point","coordinates":[-122.625204,45.504893]},
+      "properties": {
+        "name": "Harlow",
+        "locationName": "SE Division",
+        "veganStatus": "vegan-friendly",
+        "venueType": "cafe",
+        "foodTypes": ["bowls", "smoothies", "juice"],
+        "address": "3715 SE Division St, Portland, OR 97202",
+        "websiteUrl": "https://www.harlowpdx.com/harlow-on-division",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "09:00", "closes": "19:00" }],
+            "tue": [{ "opens": "09:00", "closes": "19:00" }],
+            "wed": [{ "opens": "09:00", "closes": "19:00" }],
+            "thu": [{ "opens": "09:00", "closes": "19:00" }],
+            "fri": [{ "opens": "09:00", "closes": "19:00" }],
+            "sat": [{ "opens": "09:00", "closes": "19:00" }],
+            "sun": [{ "opens": "09:00", "closes": "19:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harlow-nw-23rd",
+      "geometry": {"type":"Point","coordinates":[-122.698711,45.526367]},
+      "properties": {
+        "name": "Harlow",
+        "locationName": "NW 23rd",
+        "veganStatus": "vegan-friendly",
+        "venueType": "cafe",
+        "foodTypes": ["bowls", "smoothies", "juice"],
+        "address": "505 NW 23rd Ave, Portland, OR 97210",
+        "websiteUrl": "https://www.harlowpdx.com/harlow-nw",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "09:00", "closes": "19:00" }],
+            "tue": [{ "opens": "09:00", "closes": "19:00" }],
+            "wed": [{ "opens": "09:00", "closes": "19:00" }],
+            "thu": [{ "opens": "09:00", "closes": "19:00" }],
+            "fri": [{ "opens": "09:00", "closes": "19:00" }],
+            "sat": [{ "opens": "09:00", "closes": "19:00" }],
+            "sun": [{ "opens": "09:00", "closes": "19:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petunias-pies-and-pastries",
+      "geometry": {"type":"Point","coordinates":[-122.683747,45.520951]},
+      "properties": {
+        "name": "Petunia’s Pies & Pastries",
+        "veganStatus": "vegan",
+        "venueType": "bakery",
+        "foodTypes": ["pies","pastries","doughnuts","cupcakes"],
+        "address": "610 SW 12th Ave, Portland, OR 97205",
+        "websiteUrl": "https://petuniaspiesandpastries.com/",
+        "notes": "The entire menu is gluten-free.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "09:00", "closes": "16:00" }],
+            "tue": [{ "opens": "09:00", "closes": "16:00" }],
+            "wed": [{ "opens": "09:00", "closes": "16:00" }],
+            "thu": [{ "opens": "09:00", "closes": "16:00" }],
+            "fri": [{ "opens": "09:00", "closes": "16:00" }],
+            "sat": [{ "opens": "09:00", "closes": "16:00" }],
+            "sun": [{ "opens": "09:00", "closes": "16:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sweetpea-baking-company",
+      "geometry": {"type":"Point","coordinates":[-122.653428,45.519449]},
+      "properties": {
+        "name": "Sweetpea Baking Company",
+        "veganStatus": "vegan",
+        "venueType": "bakery",
+        "foodTypes": ["pastries","cakes","bagels","sandwiches"],
+        "address": "1205 SE Stark St, Portland, OR 97214",
+        "websiteUrl": "https://sweetpeabaking.com/",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "09:00", "closes": "15:00" }],
+            "tue": [{ "opens": "09:00", "closes": "15:00" }],
+            "wed": [{ "opens": "09:00", "closes": "15:00" }],
+            "thu": [{ "opens": "09:00", "closes": "15:00" }],
+            "fri": [{ "opens": "09:00", "closes": "15:00" }],
+            "sat": [{ "opens": "09:00", "closes": "15:00" }],
+            "sun": [{ "opens": "09:00", "closes": "15:00" }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "matador-east-portland",
+      "geometry": { "type": "Point", "coordinates": [-122.640817, 45.522736] },
+      "properties": {
+        "name": "Matador",
+        "locationName": "East Burnside",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["mexican", "burritos", "tacos"],
+        "address": "2424 E Burnside St, Portland, OR 97214",
+        "websiteUrl": "https://www.matadorrestaurants.com/locations/se-portland",
+        "notes": "Ask for the vegan version of the Beyond Burrito.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "tue": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "wed": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "thu": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "fri": [{ "opens": "11:00", "closes": "01:00", "closesNextDay": true }],
+            "sat": [{ "opens": "11:00", "closes": "01:00", "closesNextDay": true }],
+            "sun": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "matador-nw-portland",
+      "geometry": { "type": "Point", "coordinates": [-122.698583, 45.533252] },
+      "properties": {
+        "name": "Matador",
+        "locationName": "NW 23rd",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["mexican", "burritos", "tacos"],
+        "address": "1438 NW 23rd Ave, Portland, OR 97210",
+        "websiteUrl": "https://www.matadorrestaurants.com/locations/nw-portland",
+        "notes": "Ask for the vegan version of the Beyond Burrito.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "tue": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "wed": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "thu": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "fri": [{ "opens": "11:00", "closes": "01:00", "closesNextDay": true }],
+            "sat": [{ "opens": "11:00", "closes": "01:00", "closesNextDay": true }],
+            "sun": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "matador-north-portland",
+      "geometry": { "type": "Point", "coordinates": [-122.666911, 45.553461] },
+      "properties": {
+        "name": "Matador",
+        "locationName": "North Williams",
+        "veganStatus": "vegan-friendly",
+        "venueType": "restaurant",
+        "foodTypes": ["mexican", "burritos", "tacos"],
+        "address": "4111 N Williams Ave, Portland, OR 97217",
+        "websiteUrl": "https://www.matadorrestaurants.com/locations/n-portland-williams",
+        "notes": "Ask for the vegan version of the Beyond Burrito.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "tue": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "wed": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "thu": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }],
+            "fri": [{ "opens": "11:00", "closes": "01:00", "closesNextDay": true }],
+            "sat": [{ "opens": "11:00", "closes": "01:00", "closesNextDay": true }],
+            "sun": [{ "opens": "11:00", "closes": "00:00", "closesNextDay": true }]
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "feral",
+      "geometry": { "type": "Point", "coordinates": [-122.648168, 45.562606] },
+      "properties": {
+        "name": "Feral",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["pacific-northwest", "seasonal"],
+        "address": "1640 NE Killingsworth St, Portland, OR 97211",
+        "websiteUrl": "https://feralvegan.com/",
+        "notes": "Seasonal menu featuring Pacific Northwest produce.",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-07",
+          "weekly": {
+            "mon": [],
+            "tue": [],
+            "wed": [{ "opens": "17:00", "closes": "21:00" }],
+            "thu": [{ "opens": "17:00", "closes": "21:00" }],
+            "fri": [{ "opens": "17:00", "closes": "22:00" }],
+            "sat": [{ "opens": "17:00", "closes": "22:00" }],
+            "sun": []
+          }
+        }
+      }
     }
   ]
 }
