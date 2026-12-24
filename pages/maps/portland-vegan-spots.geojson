@@ -929,6 +929,38 @@
           }
         }
       }
+    },
+    {
+      "type": "Feature",
+      "id": "face-plant",
+      "geometry": { "type": "Point", "coordinates": [-122.698716, 45.555634] },
+      "properties": {
+        "name": "Face Plant",
+        "veganStatus": "vegan",
+        "venueType": "restaurant",
+        "foodTypes": ["burgers", "fries"],
+        "address": "3110 N Going St, Portland, OR 97217",
+        "websiteUrl": "https://www.eatfaceplant.com/location",
+        "hours": {
+          "timeZone": "America/Los_Angeles",
+          "verifiedOn": "2026-12-24",
+          "weekly": {
+            "mon": [{ "opens": "11:00", "closes": "22:00" }],
+            "tue": [{ "opens": "11:00", "closes": "22:00" }],
+            "wed": [{ "opens": "11:00", "closes": "22:00" }],
+            "thu": [{ "opens": "11:00", "closes": "22:00" }],
+            "fri": [{ "opens": "11:00", "closes": "22:00" }],
+            "sat": [{ "opens": "11:00", "closes": "22:00" }],
+            "sun": [{ "opens": "11:00", "closes": "22:00" }]
+          },
+          "exceptions": {
+            "2026-12-24": [],
+            "2026-12-25": [],
+            "2026-12-31": [{ "opens": "11:00", "closes": "18:00" }],
+            "2027-01-01": []
+          }
+        }
+      }
     }
   ]
 }
