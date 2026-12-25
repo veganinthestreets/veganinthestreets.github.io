@@ -305,7 +305,7 @@
                     const spotLayer = L.geoJSON(spots, {
                         filter: ({ geometry }) => geometry?.type === 'Point',
                         pointToLayer: ({ properties }, latlng) => {
-                            venueTypes.add(legendType(properties.venueType));
+                            venueTypes.add(properties.venueType);
                             const { name } = properties;
                             const icon = L.divIcon({
                                 className: `spot-pin spot-pin--${properties.veganStatus}`,
@@ -350,10 +350,6 @@
             return response.json();
         }
 
-        function legendType(type) {
-            return type === 'cafe' ? 'restaurant' : type;
-        }
-
         function enableLegendControls(map, spotLayer) {
             const markers = spotLayer.getLayers();
             const legend = document.getElementById('spot-legend');
@@ -370,7 +366,7 @@
                 for (const marker of markers) {
                     const { veganStatus, venueType, hours } = marker.feature.properties;
                     const isOpen = isSpotOpen(hours, now);
-                    const visible = selectedStatuses.has(veganStatus) && selectedTypes.has(legendType(venueType))
+                    const visible = selectedStatuses.has(veganStatus) && selectedTypes.has(venueType)
                         && (showClosed.checked || isOpen !== false);
                     if (visible && !spotLayer.hasLayer(marker)) {
                         spotLayer.addLayer(marker);
